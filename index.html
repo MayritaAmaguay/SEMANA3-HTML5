@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Semana 3 - Página Web HTML5</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <h1>Mi Página Web Semana 3</h1>
+        <nav>
+            <ul>
+                <li><a href="#introduccion">Inicio</a></li>
+                <li><a href="#contenido">Contenido</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="introduccion">
+            <h2>Introducción</h2>
+            <p>
+                Esta página fue creada utilizando <strong>HTML5</strong> y organizada con 
+                etiquetas <em>semánticas</em> para cumplir con los estándares modernos de desarrollo web.
+            </p>
+        </section>
+
+        <section id="contenido">
+            <h2>Contenido Principal</h2>
+
+            <article>
+                <h3>Imagen y Video</h3>
+                <p>A continuación se muestran los recursos multimedia agregados al proyecto.</p>
+
+                <!-- Imagen -->
+                <img src="assets/img/imagen1.jpg" alt="Imagen de ejemplo" width="300">
+
+                <!-- Video -->
+                <video src="assets/video/video1.mp4" controls width="400"></video>
+            </article>
+
+            <article>
+                <h3>Listas</h3>
+
+                <h4>Lista ordenada</h4>
+                <ol>
+                    <li>Primer paso</li>
+                    <li>Segundo paso</li>
+                    <li>Tercer paso</li>
+                </ol>
+
+                <h4>Lista desordenada</h4>
+                <ul>
+                    <li>Elemento A</li>
+                    <li>Elemento B</li>
+                    <li>Elemento C</li>
+                </ul>
+            </article>
+
+            <article>
+                <h3>Tabla de Datos</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Producto</th>
+                            <th>Precio</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Mouse</td>
+                            <td>$10</td>
+                        </tr>
+                        <tr>
+                            <td>Teclado</td>
+                            <td>$15</td>
+                        </tr>
+                        <tr>
+                            <td>Pantalla</td>
+                            <td>$120</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </article>
+
+            <article>
+                <h3>Enlaces</h3>
+                <p>
+                    Visita este enlace externo:  
+                    <a href="https://developer.mozilla.org/es/" target="_blank">
+                        Documentación de HTML en MDN
+                    </a>
+                </p>
+            </article>
+
+        </section>
+
+        <section id="contacto">
+            <h2>Formulario de Contacto</h2>
+            <form>
+                <label>Nombre:</label>
+                <input type="text" required>
+
+                <label>Correo:</label>
+                <input type="email" required>
+
+                <button type="submit">Enviar</button>
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2025 - Página creada para la Semana 3</p>
+    </footer>
+
+</body>
+</html>
